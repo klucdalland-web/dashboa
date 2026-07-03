@@ -1,0 +1,133 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #0a0e1f;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(140px, 200px) minmax(0, 1fr) minmax(160px, 220px);
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header header"
+      "nav main aside"
+      "footer footer footer";
+    min-height: 100vh;
+    gap: 1px;
+    background-color: #232a4d;
+  }
+
+  .layout > * {
+    background-color: #0a0e1f;
+  }
+
+  .zone-header {
+    grid-area: header;
+    padding: 18px 30px;
+    background-color: #10152b;
+  }
+
+  .zone-header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #22d3ee;
+  }
+
+  .zone-nav {
+    grid-area: nav;
+    padding: 24px 18px;
+    background-color: #10152b;
+  }
+
+  .zone-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .zone-nav a {
+    display: block;
+    color: #b6bdd1;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+  }
+
+  .zone-nav a.active {
+    background-color: #1a2140;
+    color: #22d3ee;
+  }
+
+  .zone-main {
+    grid-area: main;
+    padding: 30px;
+  }
+
+  .zone-main h1 {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+  }
+
+  .zone-main p.sub {
+    color: #b6bdd1;
+    margin-bottom: 24px;
+  }
+
+  .stats {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    background-color: #10152b;
+    border: 1px solid #232a4d;
+    border-radius: 8px;
+    padding: 16px;
+    flex: 1 1 140px;
+  }
+
+  .stat .value {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .stat .label {
+    color: #b6bdd1;
+    font-size: 0.85rem;
+  }
+
+  .zone-aside {
+    grid-area: aside;
+    padding: 24px 18px;
+    background-color: #10152b;
+  }
+
+  .zone-aside h3 {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+
+  .zone-aside .card {
+    background-color: #1a2140;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    color: #b6bdd1;
+  }
+
+  .zone-footer {
+    grid-area: footer;
+    padding: 16px 30px;
+    background-color: #10152b;
+    font-size: 0.85rem;
+    color: #b6bdd1;
+  }
